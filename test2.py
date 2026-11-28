@@ -25,8 +25,8 @@ class VoiceAssistantCore:
         }
 
         # Hugging Face API
-        self.HF_API_TOKEN = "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"
-        self.HF_API_URL = "https://api-inference.huggingface.co/models/bigscience/bloomz"
+        self.HF_API_TOKEN = ""
+        self.HF_API_URL = ""
 
     def init_engine(self):
         if self.engine is None:
